@@ -1,67 +1,54 @@
 <h2 align="center">Hi, I'm TECBURST</h2>
 
 <p align="center">
-  I build internal software for a company in the security industry,<br>
-  and small, sharp tools in my spare time.
+  <b>I take things apart, make them faster and build what's missing.</b><br>
+  Game mods, communities, server tools, firmware.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
 </p>
 
----
+### Closed source projects
 
-### Where my projects live
-Most of my projects, including the public ones, live in my organization
-**[TECBURST FOUNDRY](https://github.com/TECBURST-FOUNDRY)**. An organization can
-share self-hosted GitHub Actions runners across its repositories, while a
-personal account has to register them for each repository separately. This
-account holds my profile and a few personal repositories.
+Free to use, but the code stays with me.
 
-### At work
-The tools people use every day to plan routes, handle faults and keep track of
-customers.
-- Backends in **Go**, frontends in **Vue 3 + TypeScript**
-- Running on **Kubernetes** with GitOps (Argo CD)
-- Single sign-on, observability (OpenTelemetry, Grafana) and CI that tells the truth
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://unchained.p42.de"><img src="https://raw.githubusercontent.com/TECBURST/TECBURST/main/images/unchained.png" alt="Unchained"></a>
+<h3><a href="https://unchained.p42.de">Unchained</a></h3>
+<p>Command &amp; Conquer 3: Kane's Wrath without the 30 FPS cap. As smooth as your monitor, and much faster in big battles. Same game, same rules.</p>
+<p><a href="https://unchained.p42.de/download/"><b>Download</b></a> for Windows and Linux</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://p42.de"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TECBURST/TECBURST/main/images/plattform-42.jpg"><img src="https://raw.githubusercontent.com/TECBURST/TECBURST/main/images/plattform-42.webp" alt="PLATTFORM 42"></picture></a>
+<h3><a href="https://p42.de">PLATTFORM 42</a></h3>
+<p>My gaming community on Discord. Game nights, your own channels, your own events, all on a bot and a web app I built for it. We bring the tools, you run the show.</p>
+<p><a href="https://p42.de"><b>Come and play</b></a></p>
+</td>
+</tr>
+</table>
 
-### PLATTFORM 42
-A platform for a gaming community: a Discord bot, a web app for members and
-admins, and a Go API behind both, with live updates over SSE, traced end to end.
-Plus the game servers around it, e.g. a Project Zomboid server with its own
-web management.
+### Open source projects
 
-### Small system tools
-I like building small tools that do one job well, in whatever language fits
-the problem: usually **Go**, **Python** for quick automation, and **Rust** when
-it has to be really fast or close to the metal.
+Take them, run them, change them. They live at **[TECBURST FOUNDRY](https://github.com/TECBURST-FOUNDRY)**.
 
-### Modding & reverse engineering
-- Proxy DLLs for *Command & Conquer 3: Tiberium Wars* and *Kane's Wrath*:
-  rendering decoupled from the engine's 30 Hz updates, smooth interpolation,
-  borderless window, plus notes on how the SAGE engine ticks
-- Maps for *Garry's Mod*, built and benchmarked in CI
-
-### Do I use AI?
-Yes. You wouldn't drive a nail into the wall with your bare hand either, you'd
-pick up the hammer.
-
-As long as you understand your craft, there is no point in making the work
-harder than it needs to be. What matters more is asking the right questions and
-really understanding things at their core. The tool does the typing; the
-thinking, the judgement and the responsibility stay with me.
-
-### How I like to work
-- Small, reviewed changes over big rewrites
-- A test that can fail is worth more than a green badge
-- Interfaces that work on a phone, not just on a desk
-
----
-
-<sub>Most of this lives in private repositories, so the contribution graph shows
-more than the public repositories do.</sub>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/TECBURST-FOUNDRY/firestorm-rcon-commander"><img src="https://raw.githubusercontent.com/TECBURST-FOUNDRY/.github/main/profile/images/firestorm-rcon-commander.png" alt="The player list of a game server on a PC and on a phone"></a>
+<h3><a href="https://github.com/TECBURST-FOUNDRY/firestorm-rcon-commander">Firestorm RCON Commander</a></h3>
+<p>Run your Firestorm game servers from a web page, on your PC or your phone.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/TECBURST-FOUNDRY/cyd-air-dashboard-rs"><img src="https://raw.githubusercontent.com/TECBURST-FOUNDRY/.github/main/profile/images/cyd-air-dashboard-rs.png" alt="The air quality, overview and weather screens of the display"></a>
+<h3><a href="https://github.com/TECBURST-FOUNDRY/cyd-air-dashboard-rs">CYD Air Dashboard</a></h3>
+<p>A $15 touch display that tells you when to open the window.</p>
+</td>
+</tr>
+</table>
