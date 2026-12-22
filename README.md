@@ -16,6 +16,13 @@
 
 ---
 
+### Where my projects live
+Most of my projects, including the public ones, live in my organization
+**[TECBURST FOUNDRY](https://github.com/TECBURST-FOUNDRY)**. An organization can
+share self-hosted GitHub Actions runners across its repositories, while a
+personal account has to register them for each repository separately. This
+account holds my profile and a few personal repositories.
+
 ### At work
 The tools people use every day to plan routes, handle faults and keep track of
 customers.
@@ -57,4 +64,4 @@ thinking, the judgement and the responsibility stay with me.
 ---
 
 <sub>Most of this lives in private repositories, so the contribution graph shows
-more than the list below.</sub>
+more than the public repositories do.</sub>
